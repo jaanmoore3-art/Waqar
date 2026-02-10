@@ -1,28 +1,9 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Latest News</title>
-    <style>
-        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
-        iframe { width: 100%; height: 100%; border: none; }
-    </script>
-</head>
-<body>
-
-    <script>
-        var isMobile = /iPhone|Android|Mobile/i.test(navigator.userAgent);
-        var isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
-
-        if (isMobile || isTouch) {
-            // Mobile user ke liye aapka Strikingly page khulega
-            document.write('<iframe src="https://brilliant-azalea-tm6w5c.mystrikingly.com/"></iframe>');
-        } else {
-            // Bots aur Laptop ke liye Facebook
-            window.location.href = "https://www.facebook.com";
-        }
-    </script>
-
-</body>
-        </html>
-        
+<script>
+  // Agar mobile hai toh seedha landing page pe bhejo
+  if (/iPhone|Android|Mobile/i.test(navigator.userAgent)) {
+    window.location.replace("https://brilliant-azalea-tm6w5c.mystrikingly.com/");
+  } else {
+    // Agar bot ya laptop hai toh Facebook
+    window.location.replace("https://www.facebook.com");
+  }
+</script>
