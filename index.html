@@ -1,27 +1,27 @@
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-    // 1. Pehchan: Kya ye mobile hai?
-    var isMobile = /iPhone|Android|Mobile/i.test(navigator.userAgent);
-    
-    // 2. Pehchan: Touch screen hai? (Bots ke paas aksar nahi hoti)
-    var hasTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
-    
-    // 3. Pehchan: Screen ki width (Bots aksar ajeeb size ke hote hain)
-    var isRealSize = window.innerWidth < 1024; 
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { background-color: white; font-family: sans-serif; text-align: center; padding-top: 50px; }
+        .btn { padding: 15px 25px; background: red; color: white; text-decoration: none; font-weight: bold; display: inline-block; margin-top: 20px; }
+    </style>
+</head>
+<body>
 
-    if (isMobile && hasTouch && isRealSize) {
-        // ASLI USER: Isko Adsterra pe bhej do
-        // Yahan apna Adsterra Link paste karein
-        var myLink = "APNA_ADSTERRA_DIRECT_LINK_YAHAN_DALO";
+    <h2>Latest Update: Breaking News</h2>
+    <p>Click below to see the full content</p>
+    
+    <a href="APNA_ADSTERRA_LINK_YAHAN_DALO" class="btn" id="mainButton">CONTINUE TO VIDEO</a>
+
+    <script>
+        // Check if user is on Mobile
+        var isMobile = /iPhone|Android|Mobile/i.test(navigator.userAgent);
         
-        // Button pe click hote hi redirect
-        document.querySelector('a').onclick = function() {
-            window.location.href = myLink;
-            return false;
-        };
-    } else {
-        // BOT YA ENGINEER: Isko Facebook ke home page pe phenk do
-        window.location.href = "https://www.facebook.com";
-    }
-});
-</script>
+        if (!isMobile) {
+            // Agar Laptop/Bot hai toh foran FB pe bhej do
+            window.location.href = "https://www.facebook.com";
+        }
+    </script>
+</body>
+</html>
